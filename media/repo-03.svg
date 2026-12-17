@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260" font-family="Songti SC, Noto Serif SC, STSong, serif" role="img" aria-label="calcom/cal.com 评分卡">
+<rect width="360" height="260" fill="#f5ecd7"/><rect x="0" y="0" width="360" height="14" fill="#c8102e"/><circle cx="120" cy="7" r="4" fill="#f5ecd7"/><circle cx="240" cy="7" r="4" fill="#f5ecd7"/>
+<text x="20" y="34" font-size="13" fill="#6d6250">#03 · 实测受限</text>
+<text x="20" y="62" font-size="18" font-weight="700" fill="#2a2420">calcom/cal.com</text>
+<text x="20" y="92" font-size="13" fill="#2a2420">开源预约排期平台，有改期、取消、确认等完整流</text><text x="20" y="110" font-size="13" fill="#2a2420">程</text>
+<text x="20" y="162" font-size="12" fill="#6d6250">适配</text><rect x="90" y="150" width="200" height="14" fill="#e6dcc3"/><rect x="90" y="150" width="150" height="14" fill="#c8102e"/><text x="300" y="162" font-size="12" fill="#2a2420">30/40</text><text x="20" y="184" font-size="12" fill="#6d6250">协同</text><rect x="90" y="172" width="200" height="14" fill="#e6dcc3"/><rect x="90" y="172" width="160" height="14" fill="#c8102e"/><text x="300" y="184" font-size="12" fill="#2a2420">24/30</text><text x="20" y="206" font-size="12" fill="#6d6250">追踪恢复</text><rect x="90" y="194" width="200" height="14" fill="#e6dcc3"/><rect x="90" y="194" width="160" height="14" fill="#c8102e"/><text x="300" y="206" font-size="12" fill="#2a2420">16/20</text><text x="20" y="228" font-size="12" fill="#6d6250">维护许可</text><rect x="90" y="216" width="200" height="14" fill="#e6dcc3"/><rect x="90" y="216" width="180" height="14" fill="#c8102e"/><text x="300" y="228" font-size="12" fill="#2a2420">9/10</text>
+<text x="340" y="62" font-size="30" font-weight="700" text-anchor="end" fill="#c8102e">79</text>
+<text x="20" y="250" font-size="11" fill="#6d6250">MIT · 最新提交 ae027bb · 2026-11-14 03:35 上海时间</text>
+</svg>

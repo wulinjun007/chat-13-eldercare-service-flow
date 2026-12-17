@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260" font-family="Songti SC, Noto Serif SC, STSong, serif" role="img" aria-label="uswds/uswds 评分卡">
+<rect width="360" height="260" fill="#f5ecd7"/><rect x="0" y="0" width="360" height="14" fill="#c8102e"/><circle cx="120" cy="7" r="4" fill="#f5ecd7"/><circle cx="240" cy="7" r="4" fill="#f5ecd7"/>
+<text x="20" y="34" font-size="13" fill="#6d6250">#08 · 源码或文档可见</text>
+<text x="20" y="62" font-size="18" font-weight="700" fill="#2a2420">uswds/uswds</text>
+<text x="20" y="92" font-size="13" fill="#2a2420">美国政府设计系统，大字号与高对比主题</text>
+<text x="20" y="162" font-size="12" fill="#6d6250">适配</text><rect x="90" y="150" width="200" height="14" fill="#e6dcc3"/><rect x="90" y="150" width="140" height="14" fill="#c8102e"/><text x="300" y="162" font-size="12" fill="#2a2420">28/40</text><text x="20" y="184" font-size="12" fill="#6d6250">协同</text><rect x="90" y="172" width="200" height="14" fill="#e6dcc3"/><rect x="90" y="172" width="133" height="14" fill="#c8102e"/><text x="300" y="184" font-size="12" fill="#2a2420">20/30</text><text x="20" y="206" font-size="12" fill="#6d6250">追踪恢复</text><rect x="90" y="194" width="200" height="14" fill="#e6dcc3"/><rect x="90" y="194" width="120" height="14" fill="#c8102e"/><text x="300" y="206" font-size="12" fill="#2a2420">12/20</text><text x="20" y="228" font-size="12" fill="#6d6250">维护许可</text><rect x="90" y="216" width="200" height="14" fill="#e6dcc3"/><rect x="90" y="216" width="160" height="14" fill="#c8102e"/><text x="300" y="228" font-size="12" fill="#2a2420">8/10</text>
+<text x="340" y="62" font-size="30" font-weight="700" text-anchor="end" fill="#c8102e">68</text>
+<text x="20" y="250" font-size="11" fill="#6d6250">多许可（公有领域 + Apache-2.0 + 字体许可） · 最新提交 5775d50 · 2026-12-12 04:59 上海时间</text>
+</svg>

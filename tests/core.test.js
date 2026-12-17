@@ -1,0 +1,26 @@
+// node tests/core.test.js
+const assert = require("assert");
+const F = require("../lib/flow-core.js");
+let pass = 0, fail = 0; const t = (n, f) => { try { f(); pass++; console.log("ok -", n); } catch (e) { fail++; console.log("FAIL -", n, e.message); } };
+const run = (evs) => evs.reduce((s, e) => F.step(s, e), F.init());
+t("10 个状态，对话给的 5 条文案标了来源", () => { assert.strictEqual(Object.keys(F.STATES).length, 10); assert.strictEqual(Object.values(F.STATES).filter(s => s.src === "对话").length, 5); });
+t("无死路：除已完成外每个状态都有事件，且都能走到已完成", () => { const a = F.audit(); assert.deepStrictEqual(a.dead, []); assert.deepStrictEqual(a.stuck, []); });
+t("转移表只指向已定义状态", () => Object.values(F.T).forEach(tr => Object.values(tr).forEach(to => assert.ok(to === "@prev" || F.STATES[to], to))));
+t("正常路径 2 步完成", () => { const s = run(["approve", "finish"]); assert.strictEqual(s.state, "done"); assert.strictEqual(s.taps, 2); });
+t("超时后提醒可回到待确认", () => assert.strictEqual(run(["expire", "remind"]).state, "pending"));
+t("家属拒绝后可改期", () => assert.strictEqual(run(["reject", "reschedule", "pickFree"]).state, "pending"));
+t("改期撞车后可保留原时间", () => assert.strictEqual(run(["approve", "reschedule", "pickBusy", "keepOld"]).state, "confirmed"));
+t("问费用后返回原状态", () => { assert.strictEqual(run(["askFee", "back"]).state, "pending"); assert.strictEqual(run(["approve", "askFee", "back"]).state, "confirmed"); });
+t("不可用事件不改变状态、不计步、写日志", () => { const s = run(["finish"]); assert.strictEqual(s.state, "pending"); assert.strictEqual(s.taps, 0); assert.ok(s.log[0].includes("不可用")); });
+t("对比度：黑白 21:1，#777 对白 4.48:1", () => { assert.strictEqual(F.contrast("#000", "#fff"), 21); assert.strictEqual(F.contrast("#777777", "#ffffff"), 4.48); });
+t("颜色格式错误返回 null", () => assert.strictEqual(F.contrast("red", "#fff"), null));
+t("医疗词扫描", () => { assert.deepStrictEqual(F.medScan("陪您散步"), []); assert.deepStrictEqual(F.medScan("顺便量血压和用药提醒"), ["用药", "血压"]); });
+const good = { body: 24, title: 32, fg: "#1a1a1a", bg: "#fffaf0", hit: 64, steps: 3, voice: true, fee: true, receipt: true, copy: "陪您散步" };
+t("默认参数两套标准全通过", () => { assert.ok(F.check(good, "chat").every(i => i.pass)); assert.ok(F.check(good, "miit").every(i => i.pass)); });
+t("20pt 正文：对话目标不通过，规范通过", () => { const p = Object.assign({}, good, { body: 20 }); assert.ok(!F.check(p, "chat")[0].pass); assert.ok(F.check(p, "miit")[0].pass); });
+t("规范：字号大于 18 时对比度要求降为 3:1", () => { const p = Object.assign({}, good, { body: 20, fg: "#777777", bg: "#ffffff" }); const c = F.check(p, "miit").find(i => i.name === "文字对比度"); assert.strictEqual(c.need, "≥3:1"); assert.ok(c.pass); });
+t("规范：18pt 时要求 4.5:1", () => { const p = Object.assign({}, good, { body: 18, fg: "#777777", bg: "#ffffff" }); assert.ok(!F.check(p, "miit").find(i => i.name === "文字对比度").pass); });
+t("4 步核心路径不满足对话目标", () => assert.ok(!F.check(Object.assign({}, good, { steps: 4 }), "chat").find(i => i.name === "核心路径步数").pass));
+t("文案含医疗词判不通过", () => assert.ok(!F.check(Object.assign({}, good, { copy: "提醒您服药" }), "chat").find(i => i.name.startsWith("无医疗")).pass));
+t("验收单 Markdown 含两套标准和来源说明", () => { const m = F.toMd(good, F.check(good, "chat"), F.check(good, "miit")); assert.ok(m.includes("未独立核验") && m.includes("工信部")); });
+console.log("\n" + pass + " passed, " + fail + " failed"); if (fail) process.exit(1);

@@ -1,0 +1,62 @@
+{
+ "正常": {
+  "trace": [
+   "pending",
+   "confirmed",
+   "done"
+  ],
+  "status": "done"
+ },
+ "超时": {
+  "trace": [
+   "pending",
+   "timeout",
+   "pending",
+   "confirmed",
+   "done"
+  ],
+  "status": "done"
+ },
+ "人工退回": {
+  "trace": [
+   "pending",
+   "rejected",
+   "resched",
+   "pending",
+   "confirmed",
+   "done"
+  ],
+  "status": "done"
+ },
+ "改期撞车": {
+  "trace": [
+   "pending",
+   "confirmed",
+   "resched",
+   "conflict",
+   "pending",
+   "confirmed",
+   "done"
+  ],
+  "status": "done"
+ },
+ "服务未完成": {
+  "trace": [
+   "pending",
+   "confirmed",
+   "undone",
+   "resched",
+   "pending",
+   "confirmed",
+   "done"
+  ],
+  "status": "done"
+ },
+ "非法事件": {
+  "trace": [
+   "pending",
+   "pending"
+  ],
+  "status": "active"
+ }
+}
