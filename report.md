@@ -1,12 +1,14 @@
 # 对话 13｜养老机构适老化预约服务：流程、文案、异常与验收
 
-在线页面：https://wulinjun007.github.io/chat-13-eldercare-service-flow/  
-仓库：https://github.com/wulinjun007/chat-13-eldercare-service-flow  
+在线页面：https://wulinjun007.github.io/chat-13-eldercare-service-flow/
+仓库：https://github.com/wulinjun007/chat-13-eldercare-service-flow
 原对话：https://grok.com/c/a3bd3c0e-76ff-4467-a9d5-119a13e68e67
 
 > 时间均为上海时间。人物、时间、费用都是对话里的虚构数据（来源：用户 Grok 对话，未独立核验）。阈值是建议值，判断标推断。
-
+>
 > 缺失说明：Grok 回复里生成的 6 张界面示意图和一份 PDF（约 2.0 MB）没有随对话导出，本站拿不到，也不重画成「原图」。页面上的手机界面是按对话文字重新做的可交互版本；对话提到的 19 个参考来源也没有导出。
+>
+> 改版说明（2026-12-18）：视觉从撕页挂历风换成苹果发布会 Keynote 式分镜与便当格，参照 appleslides.com 的便当格画廊与 apple.com 公开页面的排版实测值。同时新增三节：06 全球标准、07 设计仓库 Top 50、08 借鉴落地。旧锚点 #tool、#s01 到 #s09、#verify 保留，后移的章节改用新编号。
 
 ## 01 需求：专家 4 问，再用 ①–⑤ 重写
 
@@ -20,15 +22,15 @@ Grok 给了虚构人物（王阿姨 75 岁、儿子王建国）、5 条状态文
 |---|---|
 | 谁在用这个界面？老人自己，还是家属或前台？ | 三方都用：老人看状态和回执，家属做授权和费用知情，前台处理异常。本站只做老人端的手机界面，家属端和前台端写在 ⑤ 里。 |
 | 家属授权会不会变成「替老人做主」？ | 会有这个风险。设计上老人发起、家属确认，老人始终能看到每一步；家属拒绝时要告诉老人原因，并给老人自己的选择（改期或请工作人员说明）。 |
-| 验收标准哪来的？是否比国家规范更严？ | 对话给的目标是正文≥24pt、标题≥32pt、对比度≥7:1、热区≥60×60。对照工信部《移动互联网应用（APP）适老化通用设计规范》原文：适老版主要文字≥18dp/pt，对比度≥4.5:1（字号大于 18 时≥3:1），适老版主要组件热区≥60×60dp/pt。对话目标比规范更严，属于设计目标而不是法规要求。 |
+| 验收标准哪来的？是否比国家规范更严？ | 对话给的目标是正文≥24pt、标题≥32pt、对比度≥7:1、热区≥60×60。对照工信部《移动互联网应用（APP）适老化通用设计规范》原文（2026-12-18 从 gov.cn 通知附件核对）：适老版主要文字≥18dp/pt，对比度≥4.5:1（字号大于 18 时≥3:1），适老版主要组件热区≥60×60dp/pt。对话目标比规范更严，属于设计目标而不是法规要求。7:1 出自 WCAG 2.2 AAA（1.4.6），工信部规范原文里没有这个数字。 |
 | 「不涉及医疗」怎么在产品里落实？ | 服务目录只放陪伴聊天、散步这类非医疗项目；文案做关键词检查（诊断、用药、护理操作等），检查器里已经做了。 |
 
 ### 重写后的需求
 
-① 范围：一个非医疗陪伴类服务的预约闭环，6 个节点（预约状态、服务时间、家属授权、改期、费用说明、服务回执），全部用虚构数据。  
-② 状态：10 个状态（对话给了 5 个，本站补 5 个异常状态），每个状态都有口语文案、下一步按钮和「联系工作人员」入口；除「已完成」外不能有死路。  
-③ 异常：时间冲突、家属拒绝、授权超时、改期失败、费用疑问、服务未完成，每类写清原因、退路和兜底人。  
-④ 验收：两套标准并列，对话目标（更严）和工信部规范最低值（已核对原文）；加上语音播报、费用透明、回执完整、无医疗描述 4 条。  
+① 范围：一个非医疗陪伴类服务的预约闭环，6 个节点（预约状态、服务时间、家属授权、改期、费用说明、服务回执），全部用虚构数据。
+② 状态：10 个状态（对话给了 5 个，本站补 5 个异常状态），每个状态都有口语文案、下一步按钮和「联系工作人员」入口；除「已完成」外不能有死路。
+③ 异常：时间冲突、家属拒绝、授权超时、改期失败、费用疑问、服务未完成，每类写清原因、退路和兜底人。
+④ 验收：两套标准并列，对话目标（更严）和工信部规范最低值（已核对原文）；加上语音播报、费用透明、回执完整、无医疗描述 4 条。
 ⑤ 交付：可交互的老人端原型 + 验收检查器 + 状态图；家属端（授权、拒绝原因、费用知情）和前台端（超时处理、回访）作为下一步。
 
 ## 02 不同年薪层级怎么想这件事（全部为推断）
@@ -44,36 +46,32 @@ Grok 给了虚构人物（王阿姨 75 岁、儿子王建国）、5 条状态文
 
 ## 03 GitHub 仓库：10 个，逐个核验
 
-核验方式：2026-12-17 15:30–15:45（上海时间）用 GitHub API 逐个读取仓库信息和默认分支最新提交；许可证为 NOASSERTION 的读 LICENSE 原文确认。Star 为当时读数。评分按「做适老预约流程和验收」这个用途打，属于推断。
+核验方式：2026-12-18（上海时间）用 GitHub REST API 逐个读取仓库信息、许可证与默认分支最近一次提交；许可证为 NOASSERTION 的读 LICENSE 原文确认（uswds 为多许可）。Star 为复核读数，与 2026-12-17 首次核验相差几十到一百。四维打分（适配、协同、追踪恢复、维护许可，满分 100）沿用 2026-12-17 口径，属于推断。cal.com 原仓库已改名为 calcom/cal.diy，链接指向新名。
 
 | 排名 | 仓库 | 最新提交（上海时间） | 许可证 | Star | 适配 | 协同 | 追踪恢复 | 维护许可 | 总分 | 标注 | 用途 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [statelyai/xstate](https://github.com/statelyai/xstate) | 3d47cfc · 2026-12-16 09:12 | MIT | 30,661 | 36 | 26 | 18 | 10 | **90** | 实测通过 | 状态机库：把预约状态和转移写成可检查的定义 |
-| 2 | [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 2c38c3e · 2026-12-15 22:45 | MPL-2.0 | 8,034 | 34 | 24 | 14 | 8 | **80** | 实测通过 | 自动化无障碍检查引擎，可查对比度、标签、焦点等 |
-| 3 | [calcom/cal.com](https://github.com/calcom/cal.com) | ae027bb · 2026-11-14 03:35 | MIT | 50,913 | 30 | 24 | 16 | 9 | **79** | 实测受限 | 开源预约排期平台，有改期、取消、确认等完整流程 |
-| 4 | [alphagov/govuk-frontend](https://github.com/alphagov/govuk-frontend) | a773f71 · 2026-12-15 23:33 | MIT | 1,491 | 30 | 22 | 12 | 10 | **74** | 源码或文档可见 | 英国政府设计系统，表单、错误提示、确认页写法成熟 |
-| 5 | [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments) | b81e68d · 2026-11-14 04:37 | GPL-3.0 | 4,548 | 32 | 20 | 14 | 6 | **72** | 源码或文档可见 | 自托管预约系统（PHP），适合机构前台排班 |
-| 6 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 1f14b1a · 2026-12-17 11:13 | Apache-2.0 | 16,143 | 28 | 20 | 12 | 10 | **70** | 源码或文档可见 | React Aria 无障碍组件，键盘与读屏支持完整 |
-| 7 | [nhsuk/nhsuk-frontend](https://github.com/nhsuk/nhsuk-frontend) | 0444dca · 2026-12-08 23:44 | MIT | 690 | 28 | 20 | 12 | 10 | **70** | 源码或文档可见 | NHS 设计系统；只借用预约、确认、通知等非医疗组件写法 |
-| 8 | [uswds/uswds](https://github.com/uswds/uswds) | 5775d50 · 2026-12-12 04:59 | 多许可（公有领域 + Apache-2.0 + 字体许可） | 7,260 | 28 | 20 | 12 | 8 | **68** | 源码或文档可见 | 美国政府设计系统，大字号与高对比主题 |
-| 9 | [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | 4e27b45 · 2026-12-17 13:33 | Apache-2.0 | 31,385 | 26 | 18 | 14 | 10 | **68** | 源码或文档可见 | 页面质量审计，含无障碍得分 |
-| 10 | [pa11y/pa11y](https://github.com/pa11y/pa11y) | 5c3b418 · 2026-11-02 07:26 | LGPL-3.0 | 4,615 | 26 | 18 | 12 | 7 | **63** | 源码或文档可见 | 命令行无障碍检查，可接入持续集成 |
+| 1 | [statelyai/xstate](https://github.com/statelyai/xstate) | f7ecaa3 · 2026-12-17 | MIT | 30,665 | 36 | 26 | 18 | 10 | **90** | 实测通过 | 状态机库：把预约状态和转移写成可检查的定义 |
+| 2 | [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | a2d21d2 · 2026-12-17 | MPL-2.0 | 8,036 | 34 | 24 | 14 | 8 | **80** | 实测通过 | 自动化无障碍检查引擎，可查对比度、标签、焦点等 |
+| 3 | [calcom/cal.diy](https://github.com/calcom/cal.diy) | ae027bb · 2026-11-13 | MIT | 50,922 | 30 | 24 | 16 | 9 | **79** | 实测受限 | 开源预约排期平台，有改期、取消、确认等完整流程 |
+| 4 | [alphagov/govuk-frontend](https://github.com/alphagov/govuk-frontend) | a773f71 · 2026-12-15 | MIT | 1,491 | 30 | 22 | 12 | 10 | **74** | 源码或文档可见 | 英国政府设计系统，表单、错误提示、确认页写法成熟 |
+| 5 | [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments) | b81e68d · 2026-11-13 | GPL-3.0 | 4,549 | 32 | 20 | 14 | 6 | **72** | 源码或文档可见 | 自托管预约系统（PHP），适合机构前台排班 |
+| 6 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum) | 8550cc4 · 2026-12-17 | Apache-2.0 | 16,144 | 28 | 20 | 12 | 10 | **70** | 源码或文档可见 | React Aria 无障碍组件，键盘与读屏支持完整 |
+| 7 | [nhsuk/nhsuk-frontend](https://github.com/nhsuk/nhsuk-frontend) | 0444dca · 2026-12-08 | MIT | 690 | 28 | 20 | 12 | 10 | **70** | 源码或文档可见 | NHS 设计系统；只借用预约、确认、通知等非医疗组件写法 |
+| 8 | [uswds/uswds](https://github.com/uswds/uswds) | 5775d50 · 2026-12-11 | 多许可（公有领域 + Apache-2.0 + 字体许可） | 7,262 | 28 | 20 | 12 | 8 | **68** | 源码或文档可见 | 美国政府设计系统，大字号与高对比主题 |
+| 9 | [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | 4e27b45 · 2026-12-17 | Apache-2.0 | 31,388 | 26 | 18 | 14 | 10 | **68** | 源码或文档可见 | 页面质量审计，含无障碍得分 |
+| 10 | [pa11y/pa11y](https://github.com/pa11y/pa11y) | 5c3b418 · 2026-11-01 | LGPL-3.0 | 4,615 | 26 | 18 | 12 | 7 | **63** | 源码或文档可见 | 命令行无障碍检查，可接入持续集成 |
 
 ### 每个仓库一张评分卡
 
-<div class="cards"><figure><img src="media/repo-01.svg" alt="statelyai/xstate 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-02.svg" alt="dequelabs/axe-core 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-03.svg" alt="calcom/cal.com 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-04.svg" alt="alphagov/govuk-frontend 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-05.svg" alt="alextselegidis/easyappointments 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-06.svg" alt="adobe/react-spectrum 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-07.svg" alt="nhsuk/nhsuk-frontend 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-08.svg" alt="uswds/uswds 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-09.svg" alt="GoogleChrome/lighthouse 评分卡" loading="lazy" width="360" height="260"></figure><figure><img src="media/repo-10.svg" alt="pa11y/pa11y 评分卡" loading="lazy" width="360" height="260"></figure></div>
-
-### 三分支图：正常 / 超时 / 人工退回
-
-<figure class="wide"><img src="media/branch.svg" alt="家属授权的正常、超时、人工退回三条路径" width="900" height="380"></figure>
+评分卡是 `media/repo-01.svg` 到 `media/repo-10.svg`。它们由 `tools/build_site.py` 从 `trials/eldercare-repos.json` 生成，页面 03 节按 4 列网格展示。另有一张三分支图 `media/branch.svg`（正常、超时、人工退回），同样由脚本生成。
 
 ### Top 3 试跑
 
 | 仓库 | 结果 | 做了什么 |
 |---|---|---|
 | xstate | **实测通过** | npm 装 xstate 5.33.5（2026-12-17 15:4x 上海时间），把站内同一张转移表转成 createMachine 定义，跑 6 条路径：正常、超时、人工退回、改期撞车、服务未完成 5 条都走到终态 done；非法事件（待确认时直接「服务完成」）被忽略，状态不变。脚本和输出在 trials/。 |
-| axe-core | **实测通过** | npm 装 axe-core 4.14.1，用 Playwright 把 axe 注入本站页面，按 WCAG 2 A/AA 规则检查。第一次跑出 color-contrast 违规 4 处（见 09 节 R2），改色后复查 0 违规、28 项通过、1 项需人工判断。 |
-| cal.com | **实测受限** | 官方自托管要 Node + PostgreSQL + 多项环境变量（或 Docker），这台机器没有 Docker 和数据库，没跑。只核验了仓库许可证（API 返回 MIT）和最新提交。 |
+| axe-core | **实测通过** | npm 装 axe-core 4.14.1，用 Playwright 把 axe 注入本站页面，按 WCAG 2 A/AA 规则检查。第一轮跑出 color-contrast 违规 4 处（见 12 节 R2），改色后复查 0 违规。本轮改版后桌面与手机均 0 违规、38 项通过。 |
+| cal.com | **实测受限** | 官方自托管要 Node + PostgreSQL + 多项环境变量（或 Docker），这台机器没有 Docker 和数据库，没跑。只核验了仓库许可证（API 返回 MIT，仓库已改名 calcom/cal.diy）和最新提交。 |
 
 复现命令：
 
@@ -92,7 +90,7 @@ cp .env.example .env && docker compose up -d   # 然后打开 http://localhost:3
 
 ### 最值得移植的机制
 
-**xstate 的「状态机即规格」**：状态和转移写成一份定义，不在定义里的事件自动被忽略，终态明确。本站把同一张转移表喂给 xstate，6 条路径的走向和站内演练台一致；站内的无死路检查（每个状态都能走到「已完成」）就是从这个思路来的。
+**xstate 的「状态机即规格」**：状态和转移写成一份定义，不在定义里的事件自动被忽略，终态明确。本站把同一张转移表喂给 xstate，6 条路径的走向和站内演练台一致；站内的无死路检查（每个状态都能走到「已完成」）就是从这个思路来的。本轮又加了 7 条一键场景，全部由同一张转移表驱动。
 
 ## 04 第一性原理 7 问
 
@@ -112,15 +110,73 @@ cp .env.example .env && docker compose up -d   # 然后打开 http://localhost:3
 
 ## 05 网站与交互工具
 
-- 交互工具：预约流程演练台。手机界面用大字显示当前状态、口语文案和可用按钮，可以把 10 个状态和 6 类异常逐一走一遍，记录步数，可开语音朗读，状态图同步高亮当前状态。下方是界面验收检查器：输入字号、颜色、热区、步数后，同时对照对话目标和工信部规范最低值，自动算对比度，扫描文案里的医疗用词，可下载验收单。
-- 视觉风格：撕页老挂历（米黄挂历纸 + 中国红大号日期 + 墨绿 + 宋体数字 + 撕页锯齿边）。每节是一页挂历，节号像日期；手机原型本身用高对比白底，不受装饰影响。
+- 视觉结构：苹果发布会 Keynote 式分镜 + 便当格。深浅画布交替，一节一屏；内容拆进 28px 圆角格子，一格只讲一个事实。参照对象是 appleslides.com（Apple 发布会幻灯片便当格画廊）与 apple.com 公开页面。实测值：正文 17px、大标题 80px / 84px、字重 600、正文色 #1d1d1f、链接 #0066cc。顶部导航是深色半透明条，滚动时高亮当前章节。
+- 交互工具：预约流程演练台。手机界面用大字显示当前状态、口语文案和可用按钮，可把 10 个状态和 6 类异常逐一走一遍，记录步数，可开语音朗读。状态图改为通栏 SVG，10 个状态、21 个可用操作、22 条箭头；当前状态蓝色高亮，出边加粗，节点可聚焦预览走向。另有 7 条一键场景，点一下自动走完并逐条播报。
+- 验收检查器：输入字号、颜色、热区、步数后，同时对照对话目标和工信部规范最低值，自动算对比度并给出 0–21 的刻度尺（标出 4.5 与 7 两条线），扫描文案里的医疗用词，可下载验收单。
+- 设计令牌：颜色、时长、缓动、圆角、字号写成 DTCG 2025.10 格式的 `design-tokens.json`。动效时长取自 Carbon Design System 的六档（70 / 110 / 150 / 240 / 400 / 700ms）；缓动取自 Material Design 3 的三条标准曲线；变量命名沿用 shadcn/ui 的语义约定；焦点环 4px 取自 NHS.UK，链接聚焦的黄底黑字取自 GOV.UK。
 - 缺失内容：Grok 回复里生成的 6 张界面示意图和一份 PDF（约 2.0 MB）没有随对话导出，本站拿不到，也不重画成「原图」。页面上的手机界面是按对话文字重新做的可交互版本；对话提到的 19 个参考来源也没有导出。
-- 图片：3 张为 AI 生成（图注都标了「AI 生成」），只做氛围示意，不是 Grok 原图。
-- 代码：零依赖原生 JS。lib/flow-core.js（状态机、无死路检查、对比度、医疗词扫描、两套验收标准）可在 Node 里单独测试。
-- 部署：public 仓库 chat-13-eldercare-service-flow。main 放源码，gh-pages 放站点。
-- Pages 只从 gh-pages 分支提供，没有 Actions，有 .nojekyll。
+- 图片：3 张为 AI 生成（图注都标了「AI 生成」），只做氛围示意，不是 Grok 原图。本轮把它们从内嵌 base64 改为独立文件 `media/photo-tablet.jpg`、`media/photo-garden.jpg`、`media/photo-staff.jpg`。
+- 代码：零依赖原生 JS。`lib/flow-core.js`（状态机、无死路检查、对比度、医疗词扫描、两套验收标准、7 条场景）可在 Node 里单独测试；`tools/build_site.py` 从 `trials/*.json` 生成评分卡 SVG、状态图、规范阶梯图与数据片段。
+- 部署：public 仓库 chat-13-eldercare-service-flow。main 放源码，gh-pages 放站点。Pages 只从 gh-pages 分支提供，没有 Actions，有 .nojekyll。
 
-## 06 100× 分析（只分析，不改代码）
+## 06 全球标准：7 条来源，逐条对照
+
+核验时间 2026-12-18（上海时间）。只记录能从官方或 W3C 页面核到的条文；没核到的写「未核验」。
+
+| 标准 / 文件 | 正文字号下限 | 对比度 | 触控目标 | 法律效力 | 适用对象 |
+|---|---|---|---|---|---|
+| 工信部 APP 适老化规范（工信厅信管函〔2021〕67 号 附件 2） | 适老版主要文字 ≥18dp/pt | ≥4.5:1；字号大于 18 时 ≥3:1 | 适老版主要组件 ≥60×60dp/pt | 部门规范（专项行动参照执行） | 提供适老化服务的 APP |
+| GB/T 37668-2019 | 未逐条核验 | 未逐条核验 | 未逐条核验 | 推荐性国家标准 | 网站与 APP 适老化及无障碍改造参照 |
+| WCAG 2.2 AA | 未设 | ≥4.5:1（大字 ≥3:1） | ≥24×24 CSS px（2.5.8） | W3C 推荐标准 | 网页内容 |
+| WCAG 2.2 AAA | 未设 | ≥7:1（大字 ≥4.5:1） | 无对应 AAA 条款 | W3C 推荐标准 | 网页内容 |
+| 美国 ADA Title II 最终规则 | 沿用 WCAG 2.1 AA | 沿用 WCAG 2.1 AA | 沿用 WCAG 2.1 AA | 法令（合规日期 2027 / 2028） | 州和地方政府网站与移动应用 |
+| 欧盟 EAA 与网页无障碍指令 | 见 EN 301 549 / WCAG | 见 EN 301 549 / WCAG | 见 EN 301 549 / WCAG | 法令 | 公共部门；EAA 覆盖公共与私营 |
+| 日本 JIS X 8341-3:2016 | 见 WCAG 2.0 派生要求 | 见 WCAG 2.0 派生要求 | 见 WCAG 2.0 派生要求 | 自愿标准（公共部门推荐） | 网页内容 |
+| 本站对话目标（未独立核验） | ≥24pt；标题 ≥32pt | ≥7:1 | ≥60×60；核心路径 ≤3 步 | 设计目标，非法规 | 本项目老人端原型 |
+
+要点与出处：
+
+- 工信部规范附件 2 原文（2026-12-18 从 gov.cn 通知页核对）：1.1 适老版主要文字信息不小于 18 dp/pt；1.2 段落内文字行距至少 1.3 倍、段落间距至少比行距大 1.3 倍；1.3 对比度至少 4.5:1（字号大于 18 时至少 3:1）；2.1 适老版主要组件可点击焦点区域不小于 60×60 dp/pt（其他页面主要组件 44×44，单独适老版 APP 首页 48×48）；2.4 浮窗关闭按钮不小于 44×44；5.1 禁广告插件与诱导类按键；5.2 个人信息最小必要。原文 https://www.gov.cn/zhengce/zhengceku/2021-04/13/content_5599225.htm
+- GB/T 37668-2019：工信部通知要求互联网网站与 APP 参照该国家标准改造。本站没有读到标准原文，具体阈值不做转述。
+- WCAG 2.2（https://www.w3.org/TR/WCAG22/）：1.4.3 正文 4.5:1、大字 3:1；1.4.6 AAA 7:1、大字 4.5:1；大字定义为 ≥18pt 或 14pt 粗体（CJK 为等效字号）；2.5.8 目标尺寸最小 24×24 CSS px（AA）；另有 2.4.11 焦点不被遮挡、2.4.13 焦点外观、2.2.2 暂停停止隐藏、1.4.12 文本间距。WCAG 未设字号下限。
+- 美国 ADA Title II（https://www.ada.gov/resources/2024-03-08-web-rule/）：司法部 2024 年最终规则采用 WCAG 2.1 AA；2026-04-20 发布的临时最终规则把合规日期延后至 2027-04-26（人口 ≥5 万）与 2028-04-26（人口 <5 万或特区）。
+- 欧盟（https://www.w3.org/WAI/policies/european-union/）：EAA 为 Directive (EU) 2019/882。W3C 政策库记录其覆盖公共与私营部门、采用 WCAG 2.2。网页无障碍指令为 Directive (EU) 2016/2102。协调标准 EN 301 549 内含 WCAG 2.1 AA。成员国转化与生效日期未逐条核验。
+- 日本（https://www.w3.org/WAI/policies/japan/）：JIS X 8341-3:2016 为 WCAG 2.0 派生标准，由 WAIC 起草，遵守属自愿；总务省通过「みんなの公共サイト運用ガイドライン（2016）」推荐公共部门采用；另列《障害者を理由とする差別の解消の推進に関する法律》为相关法。2024 年改订与民间义务化未核验。
+- 老龄用户资源（https://www.w3.org/WAI/older-users/）：W3C WAI 把年龄相关的视力、听力、运动、认知变化对应到 WCAG 条款。资源含 How WCAG 2 Applies 与 Literature Review。
+
+站点自查（推断，自评）：手机原型正文 24px、行高 1.5、对比度 17.4:1、按钮最小高度 64px；站点正文 19px、行高 1.65、正文对比度 16.8:1；无弹窗、无广告、不收集个人信息。对照工信部附件 2 的 7 条界面相关条款，6 条「达到」，1 条「不适用」（无浮窗）。
+
+## 07 设计仓库 Top 50（2026-12-18 核验）
+
+用 GitHub REST API 逐个读取星标、许可证、最近推送时间与归档状态。候选 89 个，按星标取前 50，分类与中文注记为本站口径（推断）。数据落在 `trials/design-repos.json`。
+
+- 前 50 合计星标 2,213,343；MIT 许可 41 个；近 30 天内有过推送 37 个；已归档 2 个（picocss/pico、shoelace-style/shoelace）。
+- 分类构成（前 50）：组件库 25、图标 7、动效 5、样式底座 4、可视化 4、设计工具 3、设计系统 2。
+- 许可证为 NOASSERTION 或为空的条目逐个读了 LICENSE 原文修正。结果：vuetify MIT、lucide ISC、unocss MIT、fluentui MIT、semi-design MIT。Font Awesome 为 Font Awesome Free 许可，RemixIcon 为 Remix Icon License 1.0。uswds 与 elastic/eui 为多许可，design-tokens 为 W3C 文档许可。GSAP 无 LICENSE 文件，animate-ui 未识别。
+- 仓库改名处理：ark-ui/ark-ui 现为 chakra-ui/ark（5,517 星）；open-props 归 argyleink/open-props；basecoat 归 hunvreus/basecoat；material-web 归 material-components/material-web；semi-design 归 DouyinFE/semi-design；NativeBase 归 GeekyAnts/NativeBase；panda 归 chakra-ui/panda；vanilla-extract 归 vanilla-extract-css/vanilla-extract。
+
+前 50 的前十名如下。第 1 到 3：twbs/bootstrap（175,211）、shadcn-ui/ui（130,873）、d3/d3（114,148）。第 4 到 7：ant-design/ant-design（100,628）、mui/material-ui（99,501）。再往后：tailwindlabs/tailwindcss（99,216）、storybookjs/storybook（91,981）。第 8 到 10：FortAwesome/Font-Awesome（77,084）、juliangarnier/anime（76,024）、apache/echarts（67,974）。完整 50 行在页面 07 节与数据文件里。
+
+## 08 借鉴落地：从规范到本站的具体位置
+
+| 借鉴点 | 来源 | 本站落地 |
+|---|---|---|
+| 动效时长六档 70 / 110 / 150 / 240 / 400 / 700ms | carbon-design-system/carbon（Apache-2.0，motion.tokens.json） | `--dur-fast-01` 到 `--dur-slow-02`；按压、悬停、状态图高亮、卡片揭示、滚动揭示 |
+| 三条标准缓动：standard、emphasized-decelerate、emphasized-accelerate | material-components/material-web（Apache-2.0，_md-sys-motion.scss） | `--ease-standard`、`--ease-out`、`--ease-in`；05 节可悬停演示条 |
+| 链接聚焦黄底黑字（#ffdd00 + #0b0c0c，对比度 14.55:1） | alphagov/govuk-frontend（MIT，_focused.scss） | 正文内联链接 `:focus-visible` |
+| 4px 焦点环 + forced-colors 回退 | nhsuk/nhsuk-frontend（MIT，_focused.scss） | `--focus-width: 4px`；全站 `:focus-visible` |
+| 键盘漫游标签页（方向键、Home、End、自动激活） | radix-ui/primitives（MIT，tabs.tsx） | 07 节 Top 50 分类标签 |
+| 语义 CSS 变量命名 | shadcn-ui/ui（MIT） | `styles.css` 的 `:root` 与 `.theme-*` 画布层 |
+| 令牌分层与 DTCG 2025.10 格式 | primer/primitives（MIT）、design-tokens/community-group | `design-tokens.json` |
+| 缓动曲线库命名 | argyleink/open-props（MIT，props.easing.css） | 05 节缓动演示 |
+| 线性图标 24 网格、2px 描边 | lucide-icons/lucide（ISC） | 全站内联 SVG 图标 |
+| 无样式原语 + ARIA 状态 | chakra-ui/ark（MIT）、tailwindlabs/headlessui（MIT） | 场景区、标签页、折叠面板 |
+| 先结论后细节 | govuk-frontend、nhsuk-frontend | 验收检查器两枚摘要 + 刻度尺 |
+| 移动端大热区 | ant-design/ant-design-mobile（MIT）、youzan/vant（MIT）、工信部 2.1 | 手机按钮 64px、全站 ≥44px |
+
+未采用：玻璃拟态、紫色渐变主视觉、emoji 图标、三列等宽营销卡、假 logo 墙、GSAP / Motion / Lottie、Tailwind、滚动劫持与视差。
+
+## 09 100× 分析（只分析，不改代码）
 
 | 方面 | 现在 | 放大 100 倍（100 家机构、上万位老人） | 建议改法（未实施） |
 |---|---|---|---|
@@ -132,7 +188,7 @@ cp .env.example .env && docker compose up -d   # 然后打开 http://localhost:3
 | 隐私 | 全是虚构数据 | 真实数据涉及老人和家属个人信息 | 最小化采集，家属手机号脱敏显示，授权记录留痕 |
 | 合规 | 文案关键词检查 | 服务目录扩充后可能混入医疗项目 | 服务上架时人工审核 + 词表 |
 
-## 07 对照 HMI 主线的 20 个风险
+## 10 对照 HMI 主线的 20 个风险
 
 | # | 风险 | 级别 | 应对 |
 |---|---|---|---|
@@ -140,7 +196,7 @@ cp .env.example .env && docker compose up -d   # 然后打开 http://localhost:3
 | 2 | 花太多时间做养老细节，挤占座舱作品 | 高 | 本项目收在演练台 + 状态图，不再扩展 |
 | 3 | 被追问真实用户测试，拿不出数据 | 高 | 如实说没测过，并给出测试计划 |
 | 4 | 虚构人物被误认为真实老人信息 | 中 | 页面多处标虚构 |
-| 5 | 把对话里的 7:1 当成国家规范 | 中 | 已并列两套标准并标明出处 |
+| 5 | 把对话里的 7:1 当成国家规范 | 中 | 已并列两套标准并标明出处；7:1 对应 WCAG AAA，不是工信部规范数值 |
 | 6 | 口语文案在车机场景不适用 | 中 | 车机需要更短的提示，迁移时重写 |
 | 7 | 医疗越界 | 中 | 关键词检查 + 服务目录限定 |
 | 8 | 家属授权被批评为家长主义 | 中 | 老人发起、全程知情 |
@@ -148,16 +204,16 @@ cp .env.example .env && docker compose up -d   # 然后打开 http://localhost:3
 | 10 | 状态太多老人记不住 | 中 | 老人端只显示当前状态和一个主按钮 |
 | 11 | 改期规则复杂 | 中 | 改期后统一回到待家属确认 |
 | 12 | 费用口径不清引发纠纷 | 中 | 每屏都写「已含月套餐」或具体金额 |
-| 13 | 撕页挂历风格被认为不够专业 | 低 | 只用在外框，界面原型本身是高对比白底 |
+| 13 | 发布会风格被当成营销页、不像设计文档 | 低 | 只借用分镜与便当格的信息结构；数据处保留可查表格、评分卡与真实读数文件 |
 | 14 | 和对话 12（养老采购库）、14（适老体验检查表）内容重叠 | 低 | 13 只做服务流程，14 做体验检查表，12 做采购 |
 | 15 | 缺家属端和前台端 | 中 | 列入下一步 |
 | 16 | Grok 原图丢失，无法对照 | 低 | 已在页首说明 |
 | 17 | 交互原型不是 Figma 文件，设计岗位更看重 Figma | 中 | 后续用 Figma 重建关键屏 |
 | 18 | 驾驶场景的超时阈值完全不同 | 中 | 迁移时重新定义 |
 | 19 | 对话中个人信息 | 低 | 只有虚构人物，无真实信息 |
-| 20 | 无障碍自动检查不等于老人好用 | 中 | axe-core 只作底线检查 |
+| 20 | 无障碍自动检查不等于老人好用 | 中 | axe-core 只作底线检查，仍需线下可用性测试 |
 
-## 08 20 个心智模型 + 额外模型
+## 11 20 个心智模型 + 额外模型
 
 | # | 模型 | 用在这里 |
 |---|---|---|
@@ -184,32 +240,44 @@ cp .env.example .env && docker compose up -d   # 然后打开 http://localhost:3
 
 额外模型：**三方视角切换**（老人、家属、前台各看一遍同一状态）；**无死路检查**（每个状态必须能走到终点，本站用代码自动检查）。
 
-## 09 五轮去 AI 味
+## 12 五轮去 AI 味，再加一轮改版
 
-完整记录在 iterations/ROUND_LOG.md，摘要：
+完整记录在 iterations/ROUND_LOG.md。
 
 | 轮次 | 发现的问题 | 怎么改的 | 改前 → 改后 |
 |---|---|---|---|
 | R1 | 390px 手机宽度横向溢出 146px：验收表单的输入框用浏览器默认宽度，两栏挤不下 | 输入框改为占满所在格，表单网格改用 minmax(0,1fr) | 横向溢出 146px → 0 |
 | R2 | axe-core 报 color-contrast 4 处：首屏小标签红字放在墙色底上、手机里的来源小字 #777（4.48:1）、验收结果下的来源说明 | 小字号红色改用深红 #a00d25（6.93:1），来源小字改 #595959（7:1），辅助文字色加深到 #5c5244 | axe 违规 4 处 → 0 |
-| R3 | 截图复查：状态图只有 10 个方框没有箭头，看不出状态之间怎么走，像没画完 | 按转移表自动画出 19 条箭头，双向的错开绘制，并注明「费用疑问」回到进入前的状态 | 箭头 0 → 19 |
+| R3 | 截图复查：状态图只有 10 个方框没有箭头，看不出状态之间怎么走，像没画完 | 按转移表自动画出箭头，双向的错开绘制，并注明「费用疑问」回到进入前的状态 | 箭头 0 → 19（本轮 22） |
 | R4 | 手机界面写着「按联系工作人员」，但大多数状态下根本没有这个按钮，文案和界面对不上 | 每个状态都固定显示「联系工作人员」按钮，点后只记录、不改状态，并提示是演示 | 文案与按钮不一致的状态 8 个 → 0 |
 | R5 | 手机端勾选框被挤成一大一小；deai_check 扫出一条 110 字以上的部署说明 | 勾选框固定 22px 不缩放；部署说明拆成两条 | 勾选框尺寸不一致 2 个 → 0；长句 1 → 0 |
+| R6 | 视觉只有单一挂历风；12 列大宽表难扫；3 张 base64 照片把 index.html 撑到 291 KB；缺设计规范与全球标准对照 | 重排为 13 节深浅分镜 + 便当格；仓库表改为堆叠条形排行榜 + 评分卡；状态图通栏化；新增全球标准、Top 50、借鉴落地三节；照片外置；首轮 axe 报了 3 类新问题（半透明色块文字、SVG 嵌套交互、滚动表格不可聚焦）后修掉 | index.html 291 KB → 145 KB；axe 违规 12 → 0；设计仓库核验 0 → 89 个、入榜 50 个；全球标准来源 0 → 7 条 |
 
-## 10 验证 {#verify}
+AI 味的常见特征与本站做法对照：页面 12 节列了 10 对。要点是纯黑或纯白画布加一个强调蓝、平面便当格不用玻璃模糊、线性图标统一 2px、每格只放一个事实、数字有来源或明示推断、图表带刻度与单位。
 
-检查时间：2026-12-17 16:25–16:30（上海时间）。
+## 13 验证
+
+检查时间：原版 2026-12-17；本轮改版 2026-12-18（上海时间）。所有数字来自实际运行，脚本在 tests/ 与 trials/，结果文件 `trials/verify.json`。
 
 | 检查项 | 结果 |
 |---|---|
-| 仓库 | public，main 首次提交 c0448de，gh-pages 由 main 创建 |
-| Pages 来源 | 只从 gh-pages 分支构建（GitHub 内置的 pages-build-deployment，构建分支 gh-pages，结论 success）；仓库里没有 Actions 工作流文件；根目录有 .nojekyll |
-| curl HEAD | 首页 HTTP/2 200；styles.css、app.js、lib/flow-core.js、media/branch.svg、.nojekyll 均为 200 |
-| 线上与本地一致 | 首页 md5 线上与本地相同（62e2e190…） |
-| 单元测试 | tests/core.test.js 19/19 通过 |
-| 交互测试（线上页面） | tests/ui.interact.mjs 18/18 通过；控制台无报错；桌面和手机都没有横向溢出 |
-| 无障碍 | axe-core 4.14.1：0 违规、28 项通过 |
-| 去 AI 味脚本 | 0 处问题 |
-| Top 3 试跑 | xstate 实测通过；axe-core 实测通过；cal.com 实测受限（需要 Docker / PostgreSQL） |
+| 仓库与分支 | public 仓库；main 放源码，gh-pages 放站点；本轮由改版分支推送到两个分支 |
+| Pages 来源 | 只从 gh-pages 分支构建（GitHub Pages 内置构建）；仓库里没有 Actions 工作流；根目录有 .nojekyll |
+| 在线地址 | 首页 HTTP 200；styles.css、app.js、lib/flow-core.js、design-tokens.json、media/branch.svg、media/photo-*.jpg 均为 200 |
+| 线上与本地一致 | 首页、styles.css、app.js 的 md5 线上与本地一致；本地值记录在 trials/verify.json 的 md5 字段 |
+| 单元测试 | tests/core.test.js 23/23 通过（原 19 条 + 场景 4 条） |
+| 交互测试 | tests/ui.interact.mjs 18/18（原版断言）通过；tests/ui.redesign.mjs 27/27 通过；手机 390px 下 18/18 通过；控制台无报错 |
+| 无障碍 | axe-core 4.14.1：桌面与手机均 0 违规、38 项通过 |
+| 布局 | 1440px 与 390px 宽度横向溢出均为 0；桌面状态图无需横向滚动 |
+| 减弱动效 | prefers-reduced-motion 下 158 个揭示元素全部直接可见，缓动演示停用 |
+| 去 AI 味脚本 | iterations/deai_check.py 问题数 0 |
+| 数据核验 | 设计仓库 89 个（GitHub API 读数，2026-12-18）；适老相关 10 个；全球标准 7 条来源链接均取自官方或 W3C 页面 |
 
-本节写入后又推送了一次 index.html 和 report.md，两个分支内容相同，推送后重新做了 HEAD 和 md5 检查。
+复现本地验证：
+
+```bash
+node tests/core.test.js
+PW_PATH="$(npm root -g)/playwright/index.mjs" AXE_PATH=/path/to/axe.min.js node tests/run.mjs --shots
+python3 iterations/deai_check.py .
+python3 tools/build_site.py   # 从 trials/*.json 重新生成 SVG 与数据片段
+```

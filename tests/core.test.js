@@ -23,4 +23,8 @@ t("规范：18pt 时要求 4.5:1", () => { const p = Object.assign({}, good, { b
 t("4 步核心路径不满足对话目标", () => assert.ok(!F.check(Object.assign({}, good, { steps: 4 }), "chat").find(i => i.name === "核心路径步数").pass));
 t("文案含医疗词判不通过", () => assert.ok(!F.check(Object.assign({}, good, { copy: "提醒您服药" }), "chat").find(i => i.name.startsWith("无医疗")).pass));
 t("验收单 Markdown 含两套标准和来源说明", () => { const m = F.toMd(good, F.check(good, "chat"), F.check(good, "miit")); assert.ok(m.includes("未独立核验") && m.includes("工信部")); });
+t("7 条一键场景都从待家属确认走到已完成", () => { assert.strictEqual(F.SCENARIOS.length, 7); F.SCENARIOS.forEach(sc => { const s = F.runScenario(sc.key); assert.strictEqual(s.state, "done", sc.key); assert.strictEqual(s.taps, sc.events.length, sc.key); }); });
+t("6 类异常各有一条场景覆盖", () => { const seen = {}; F.SCENARIOS.forEach(sc => { let s = F.init(); sc.events.forEach(e => { s = F.step(s, e); seen[s.state] = 1; }); }); ["feeAsk", "timeout", "rejected", "conflict", "reschFail", "undone"].forEach(k => assert.ok(seen[k], k)); });
+t("异常场景步数都不少于 4 步，正常场景 2 步", () => { assert.strictEqual(F.SCENARIOS.find(s => s.key === "normal").events.length, 2); assert.ok(F.SCENARIOS.filter(s => s.key !== "normal").every(s => s.events.length >= 4)); });
+t("不存在的场景键返回 null", () => assert.strictEqual(F.runScenario("nope"), null));
 console.log("\n" + pass + " passed, " + fail + " failed"); if (fail) process.exit(1);

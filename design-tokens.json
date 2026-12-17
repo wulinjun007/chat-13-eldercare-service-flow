@@ -1,0 +1,291 @@
+{
+ "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+ "$description": "对话 13 站点的设计令牌。颜色对比度经 scripts 验算（正文≥4.5:1）；动效时长取自 Carbon Design System motion tokens；缓动曲线取自 Material Design 3；命名沿用 shadcn/ui 语义变量约定。",
+ "color": {
+  "light": {
+   "background": {
+    "$type": "color",
+    "$value": "#ffffff",
+    "$description": "画布 1"
+   },
+   "background-2": {
+    "$type": "color",
+    "$value": "#f5f5f7",
+    "$description": "画布 2（便当格底色）"
+   },
+   "foreground": {
+    "$type": "color",
+    "$value": "#1d1d1f",
+    "$description": "正文 16.83:1"
+   },
+   "muted-foreground": {
+    "$type": "color",
+    "$value": "#6e6e73",
+    "$description": "次级文字：白底 5.07:1，灰底 4.66:1"
+   },
+   "link": {
+    "$type": "color",
+    "$value": "#0066cc",
+    "$description": "链接/强调文字：白底 5.57:1"
+   },
+   "border": {
+    "$type": "color",
+    "$value": "rgba(0,0,0,.12)",
+    "$description": "发丝线（装饰）"
+   },
+   "ok": {
+    "$type": "color",
+    "$value": "#1d7a3f",
+    "$description": "通过/正常：灰底 4.94:1"
+   },
+   "warn": {
+    "$type": "color",
+    "$value": "#9a6200",
+    "$description": "等待/注意：灰底 4.68:1"
+   },
+   "bad": {
+    "$type": "color",
+    "$value": "#b3261e",
+    "$description": "失败/异常：灰底 6.00:1"
+   }
+  },
+  "dark": {
+   "background": {
+    "$type": "color",
+    "$value": "#000000",
+    "$description": "画布 1"
+   },
+   "background-2": {
+    "$type": "color",
+    "$value": "#1d1d1f",
+    "$description": "画布 2"
+   },
+   "tile": {
+    "$type": "color",
+    "$value": "#1d1d1f",
+    "$description": "便当格底色"
+   },
+   "tile-2": {
+    "$type": "color",
+    "$value": "#2c2c2e",
+    "$description": "次级格子"
+   },
+   "foreground": {
+    "$type": "color",
+    "$value": "#f5f5f7",
+    "$description": "正文 19.29:1（黑底）/ 15.46:1（格底）"
+   },
+   "muted-foreground": {
+    "$type": "color",
+    "$value": "#a1a1a6",
+    "$description": "次级文字 8.16:1 / 6.54:1 / 5.42:1"
+   },
+   "link": {
+    "$type": "color",
+    "$value": "#2997ff",
+    "$description": "链接 6.96:1 / 5.58:1 / 4.62:1"
+   },
+   "border": {
+    "$type": "color",
+    "$value": "rgba(255,255,255,.16)",
+    "$description": "发丝线（装饰）"
+   },
+   "ok": {
+    "$type": "color",
+    "$value": "#30d158",
+    "$description": "正常 8.32:1"
+   },
+   "warn": {
+    "$type": "color",
+    "$value": "#ffd60a",
+    "$description": "等待 11.92:1"
+   },
+   "bad": {
+    "$type": "color",
+    "$value": "#ff453a",
+    "$description": "异常 4.94:1"
+   }
+  },
+  "accent": {
+   "default": {
+    "$type": "color",
+    "$value": "#0071e3",
+    "$description": "主按钮（白字 4.70:1）"
+   },
+   "hover": {
+    "$type": "color",
+    "$value": "#0066cc",
+    "$description": "悬停（白字 5.57:1）"
+   },
+   "focus-light": {
+    "$type": "color",
+    "$value": "#0066cc",
+    "$description": "浅色画布焦点环 5.57:1"
+   },
+   "focus-dark": {
+    "$type": "color",
+    "$value": "#2997ff",
+    "$description": "深色画布焦点环 6.96:1"
+   }
+  }
+ },
+ "duration": {
+  "fast-01": {
+   "$type": "duration",
+   "$value": {
+    "value": 70,
+    "unit": "ms"
+   },
+   "$description": "Carbon duration-fast-01：按压反馈"
+  },
+  "fast-02": {
+   "$type": "duration",
+   "$value": {
+    "value": 110,
+    "unit": "ms"
+   },
+   "$description": "Carbon duration-fast-02：按钮按下缩放"
+  },
+  "moderate-01": {
+   "$type": "duration",
+   "$value": {
+    "value": 150,
+    "unit": "ms"
+   },
+   "$description": "Carbon duration-moderate-01：悬停、标签切换"
+  },
+  "moderate-02": {
+   "$type": "duration",
+   "$value": {
+    "value": 240,
+    "unit": "ms"
+   },
+   "$description": "Carbon duration-moderate-02：状态图高亮、折叠箭头"
+  },
+  "slow-01": {
+   "$type": "duration",
+   "$value": {
+    "value": 400,
+    "unit": "ms"
+   },
+   "$description": "Carbon duration-slow-01：卡片缩放揭示"
+  },
+  "slow-02": {
+   "$type": "duration",
+   "$value": {
+    "value": 700,
+    "unit": "ms"
+   },
+   "$description": "Carbon duration-slow-02：滚动揭示、场景步进间隔"
+  }
+ },
+ "cubicBezier": {
+  "standard": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.2,
+    0,
+    0,
+    1
+   ],
+   "$description": "Material 3 easing-standard"
+  },
+  "emphasized-decelerate": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.05,
+    0.7,
+    0.1,
+    1
+   ],
+   "$description": "Material 3 easing-emphasized-decelerate：元素入场"
+  },
+  "emphasized-accelerate": {
+   "$type": "cubicBezier",
+   "$value": [
+    0.3,
+    0,
+    0.8,
+    0.15
+   ],
+   "$description": "Material 3 easing-emphasized-accelerate：元素退场"
+  }
+ },
+ "dimension": {
+  "radius-sm": {
+   "$type": "dimension",
+   "$value": {
+    "value": 12,
+    "unit": "px"
+   }
+  },
+  "radius-md": {
+   "$type": "dimension",
+   "$value": {
+    "value": 20,
+    "unit": "px"
+   }
+  },
+  "radius-lg": {
+   "$type": "dimension",
+   "$value": {
+    "value": 28,
+    "unit": "px"
+   }
+  },
+  "focus-width": {
+   "$type": "dimension",
+   "$value": {
+    "value": 4,
+    "unit": "px"
+   },
+   "$description": "NHS.UK Frontend 焦点环宽度"
+  },
+  "touch-target-min": {
+   "$type": "dimension",
+   "$value": {
+    "value": 60,
+    "unit": "px"
+   },
+   "$description": "工信部适老版主要组件热区下限（60×60dp/pt）"
+  }
+ },
+ "typography": {
+  "font-sans": {
+   "$type": "fontFamily",
+   "$value": [
+    "-apple-system",
+    "BlinkMacSystemFont",
+    "SF Pro Display",
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    "Noto Sans SC",
+    "sans-serif"
+   ]
+  },
+  "body": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{typography.font-sans}",
+    "fontSize": {
+     "value": 19,
+     "unit": "px"
+    },
+    "lineHeight": 1.65
+   }
+  },
+  "phone-copy": {
+   "$type": "typography",
+   "$value": {
+    "fontFamily": "{typography.font-sans}",
+    "fontSize": {
+     "value": 24,
+     "unit": "px"
+    },
+    "lineHeight": 1.5
+   },
+   "$description": "手机原型正文：达到对话目标 ≥24pt"
+  }
+ }
+}
