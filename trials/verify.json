@@ -110,5 +110,44 @@
   "index.html": "bc2d7697c05ef8ffc939bc2237802530",
   "styles.css": "282f73b67dc7d528b4e21d0fba07dbe7",
   "app.js": "7cf85aa97da576385c04a7d6bb46518e"
+ },
+ "deploy": {
+  "branch_main": "8e1d32d",
+  "branch_gh_pages": "8e1d32d",
+  "pages": {
+   "status": "built",
+   "source": "gh-pages",
+   "build_type": "legacy",
+   "built_commit": "8e1d32d",
+   "built_at": "2026-12-17T17:56:27Z"
+  },
+  "live_url": "https://wulinjun007.github.io/chat-13-eldercare-service-flow/",
+  "remote_md5": {
+   "index.html": "bc2d7697c05ef8ffc939bc2237802530",
+   "styles.css": "282f73b67dc7d528b4e21d0fba07dbe7",
+   "app.js": "7cf85aa97da576385c04a7d6bb46518e",
+   "lib/flow-core.js": "ea6f2f1cc94f634001c00cf350c9d9db",
+   "design-tokens.json": "83223015ca46ae5f0bd340e935735976",
+   "media/branch.svg": "fc714b34f1c18a658304170e36dc5206",
+   "media/photo-tablet.jpg": "fcca92b2b01f588741674dde0114fa04"
+  },
+  "local_md5": {
+   "index.html": "bc2d7697c05ef8ffc939bc2237802530",
+   "styles.css": "282f73b67dc7d528b4e21d0fba07dbe7",
+   "app.js": "7cf85aa97da576385c04a7d6bb46518e",
+   "lib/flow-core.js": "ea6f2f1cc94f634001c00cf350c9d9db",
+   "design-tokens.json": "83223015ca46ae5f0bd340e935735976",
+   "media/branch.svg": "fc714b34f1c18a658304170e36dc5206",
+   "media/photo-tablet.jpg": "fcca92b2b01f588741674dde0114fa04"
+  },
+  "md5_match": true,
+  "live_checks": {
+   "http_200_all": true,
+   "ui_interact": "18/18",
+   "ui_redesign": "27/27",
+   "axe": "0 violations, 38 passes (axe-core 4.14.1)",
+   "overflow_x": 0,
+   "console_errors": 0
+  }
  }
 }
