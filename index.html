@@ -683,4 +683,51 @@ cp .env.example .env &amp;&amp; docker compose up -d   # 然后打开 http://loc
 </tr>
 </tbody>
 </table></div></section><section id="verify" class="sheet doc"><div class="rings" aria-hidden="true"></div><header class="sh"><span class="date">10</span><div><p class="mon">第 10 页</p><h2>验证</h2></div></header>
-<p>（部署后填写）</p></section></main><footer>对话 13 · 整理于 2026-12-17（上海时间）· 人物与数据均为虚构 · 代码 MIT</footer><script src="lib/flow-core.js"></script><script src="app.js"></script></body></html>
+<p>检查时间：2026-12-17 16:25–16:30（上海时间）。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>仓库</td>
+<td>public，main 首次提交 c0448de，gh-pages 由 main 创建</td>
+</tr>
+<tr>
+<td>Pages 来源</td>
+<td>只从 gh-pages 分支构建（GitHub 内置的 pages-build-deployment，构建分支 gh-pages，结论 success）；仓库里没有 Actions 工作流文件；根目录有 .nojekyll</td>
+</tr>
+<tr>
+<td>curl HEAD</td>
+<td>首页 HTTP/2 200；styles.css、app.js、lib/flow-core.js、media/branch.svg、.nojekyll 均为 200</td>
+</tr>
+<tr>
+<td>线上与本地一致</td>
+<td>首页 md5 线上与本地相同（62e2e190…）</td>
+</tr>
+<tr>
+<td>单元测试</td>
+<td>tests/core.test.js 19/19 通过</td>
+</tr>
+<tr>
+<td>交互测试（线上页面）</td>
+<td>tests/ui.interact.mjs 18/18 通过；控制台无报错；桌面和手机都没有横向溢出</td>
+</tr>
+<tr>
+<td>无障碍</td>
+<td>axe-core 4.14.1：0 违规、28 项通过</td>
+</tr>
+<tr>
+<td>去 AI 味脚本</td>
+<td>0 处问题</td>
+</tr>
+<tr>
+<td>Top 3 试跑</td>
+<td>xstate 实测通过；axe-core 实测通过；cal.com 实测受限（需要 Docker / PostgreSQL）</td>
+</tr>
+</tbody>
+</table></div>
+<p>本节写入后又推送了一次 index.html 和 report.md，两个分支内容相同，推送后重新做了 HEAD 和 md5 检查。</p></section></main><footer>对话 13 · 整理于 2026-12-17（上海时间）· 人物与数据均为虚构 · 代码 MIT</footer><script src="lib/flow-core.js"></script><script src="app.js"></script></body></html>

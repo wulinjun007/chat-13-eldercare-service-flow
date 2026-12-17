@@ -198,4 +198,18 @@ cp .env.example .env && docker compose up -d   # 然后打开 http://localhost:3
 
 ## 10 验证 {#verify}
 
-（部署后填写）
+检查时间：2026-12-17 16:25–16:30（上海时间）。
+
+| 检查项 | 结果 |
+|---|---|
+| 仓库 | public，main 首次提交 c0448de，gh-pages 由 main 创建 |
+| Pages 来源 | 只从 gh-pages 分支构建（GitHub 内置的 pages-build-deployment，构建分支 gh-pages，结论 success）；仓库里没有 Actions 工作流文件；根目录有 .nojekyll |
+| curl HEAD | 首页 HTTP/2 200；styles.css、app.js、lib/flow-core.js、media/branch.svg、.nojekyll 均为 200 |
+| 线上与本地一致 | 首页 md5 线上与本地相同（62e2e190…） |
+| 单元测试 | tests/core.test.js 19/19 通过 |
+| 交互测试（线上页面） | tests/ui.interact.mjs 18/18 通过；控制台无报错；桌面和手机都没有横向溢出 |
+| 无障碍 | axe-core 4.14.1：0 违规、28 项通过 |
+| 去 AI 味脚本 | 0 处问题 |
+| Top 3 试跑 | xstate 实测通过；axe-core 实测通过；cal.com 实测受限（需要 Docker / PostgreSQL） |
+
+本节写入后又推送了一次 index.html 和 report.md，两个分支内容相同，推送后重新做了 HEAD 和 md5 检查。
